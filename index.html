@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Merry Christmas, my love</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#06182a">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Quicksand:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="css/images/logo.png">
+</head>
+
+<body>
+
+    <!-- Developed by GrabCharles -->
+
+    <!-- night sky: stars + moon -->
+    <div class="sky" aria-hidden="true"><div class="moon"></div></div>
+
+    <main class="scene" id="scene">
+
+        <!-- Santa's sleigh: flies by now and then, tap it -->
+        <div class="sleigh" id="sleigh" aria-hidden="true">
+            <svg viewBox="0 0 200 84" xmlns="http://www.w3.org/2000/svg">
+                <path d="M122 46 Q146 44 150 46" stroke="#f5c76b" stroke-width="1.6" fill="none" />
+                <ellipse cx="156" cy="46" rx="15" ry="9" fill="#a8683a" />
+                <circle cx="174" cy="35" r="7.5" fill="#a8683a" />
+                <circle class="nose" cx="180.5" cy="36" r="2.8" fill="#ff5a5a" />
+                <circle cx="173" cy="33" r="1.3" fill="#2a1a10" />
+                <path d="M171 29 L168 20 M168 20 L164 22 M168 20 L170 15 M176 29 L180 21 M180 21 L184 23 M180 21 L178 16"
+                    stroke="#7a4a2b" stroke-width="1.8" stroke-linecap="round" fill="none" />
+                <path d="M146 53 L144 66 M152 54 L151 66 M162 54 L164 66 M168 52 L172 64" stroke="#7a4a2b"
+                    stroke-width="2.4" stroke-linecap="round" />
+                <path d="M18 46 Q18 66 42 66 L108 66 Q122 66 126 48 L120 46 Q114 58 104 58 L44 58 Q30 58 28 40 Z"
+                    fill="#c23b4a" />
+                <path d="M10 74 Q64 80 122 72 Q132 70 128 62" stroke="#f5c76b" stroke-width="3" fill="none"
+                    stroke-linecap="round" />
+                <path d="M44 66 L44 74 M100 66 L100 72" stroke="#f5c76b" stroke-width="2.4" />
+                <circle cx="38" cy="42" r="12" fill="#8a5a33" />
+                <rect x="60" y="34" width="22" height="24" rx="10" fill="#e04a5a" />
+                <circle cx="71" cy="28" r="8" fill="#ffd9c2" />
+                <path d="M63 25 Q70 6 80 24 Z" fill="#e04a5a" />
+                <circle cx="76" cy="9" r="3.4" fill="#fff" />
+                <rect x="62.5" y="22" width="17" height="4" rx="2" fill="#fff" />
+                <path d="M64 31 Q71 41 78 31 Z" fill="#fff" />
+            </svg>
+        </div>
+
+        <!-- ===== header ===== -->
+        <header class="top">
+            <p class="kicker">december 7 &middot; one year &amp; one month</p>
+            <h2 class="title">Merry Christmas, my love</h2>
+            <p class="count" id="countPill"><span id="placed">0</span> / <span id="total">13</span> ornaments</p>
+        </header>
+
+        <!-- ===== the note card: a little message for every ornament ===== -->
+        <div class="note" id="note">
+            <div class="note-inner" id="noteInner">
+                <span class="note-month" id="noteMonth"></span>
+                <span class="note-text" id="noteText">tap a glowing sparkle on the tree</span>
+            </div>
+        </div>
+
+        <!-- ===== the tree ===== -->
+        <section class="tree-area">
+            <div class="tree-wrap" id="treeWrap">
+                <div class="tree-glow"></div>
+
+                <svg class="tree-svg" viewBox="0 0 300 380" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="pineGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#46b877" />
+                            <stop offset="100%" stop-color="#1f7a4c" />
+                        </linearGradient>
+                        <linearGradient id="starGold" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#fff3b0" />
+                            <stop offset="100%" stop-color="#f5b83d" />
+                        </linearGradient>
+                    </defs>
+
+                    <!-- trunk + red tree skirt -->
+                    <rect x="134" y="300" width="32" height="62" rx="5" fill="#7a4a2b" />
+                    <rect x="134" y="300" width="10" height="62" rx="5" fill="#93603a" />
+                    <ellipse cx="150" cy="362" rx="86" ry="13" fill="#b8293f" />
+                    <ellipse cx="150" cy="362" rx="86" ry="13" fill="none" stroke="#fff" stroke-width="3"
+                        stroke-dasharray="0.1 8" stroke-linecap="round" />
+
+                    <!-- tiers: bottom, middle, top -->
+                    <polygon points="150,156 40,300 260,300" fill="url(#pineGrad)" stroke="#26864f"
+                        stroke-width="14" stroke-linejoin="round" />
+                    <line x1="46" y1="307" x2="254" y2="307" stroke="#fff" stroke-width="11"
+                        stroke-linecap="round" stroke-dasharray="0.1 9" />
+                    <polygon points="150,106 70,218 230,218" fill="url(#pineGrad)" stroke="#26864f"
+                        stroke-width="14" stroke-linejoin="round" />
+                    <line x1="76" y1="225" x2="224" y2="225" stroke="#fff" stroke-width="11"
+                        stroke-linecap="round" stroke-dasharray="0.1 9" />
+                    <polygon points="150,66 98,140 202,140" fill="url(#pineGrad)" stroke="#26864f"
+                        stroke-width="14" stroke-linejoin="round" />
+                    <line x1="104" y1="147" x2="196" y2="147" stroke="#fff" stroke-width="11"
+                        stroke-linecap="round" stroke-dasharray="0.1 9" />
+
+                    <!-- little gifts at the base -->
+                    <g transform="translate(62 332)">
+                        <rect width="34" height="28" rx="3" fill="#5aa9e6" />
+                        <rect x="14" width="6" height="28" fill="#ffe9b0" />
+                        <path d="M17 0 C8 -9 2 -3 8 0 Z M17 0 C26 -9 32 -3 26 0 Z" fill="#ffe9b0" />
+                    </g>
+                    <g transform="translate(206 337)">
+                        <rect width="30" height="24" rx="3" fill="#ff9fb8" />
+                        <rect x="12" width="6" height="24" fill="#fff8ee" />
+                        <path d="M15 0 C7 -8 1 -3 7 0 Z M15 0 C23 -8 29 -3 23 0 Z" fill="#fff8ee" />
+                    </g>
+
+                    <!-- string lights (built by js) -->
+                    <g id="lights"></g>
+
+                    <!-- the star -->
+                    <g class="star" id="star" transform="translate(150 48)">
+                        <circle r="26" fill="transparent" />
+                        <path class="star-shape"
+                            d="M0 -20 L4.9 -6.9 L19 -6.2 L7.9 2.7 L11.8 16.2 L0 8.4 L-11.8 16.2 L-7.9 2.7 L-19 -6.2 L-4.9 -6.9 Z"
+                            stroke="#f5c76b" stroke-width="3" stroke-linejoin="round" />
+                    </g>
+                </svg>
+
+                <div class="spots" id="spots"></div>
+                <div class="ornaments" id="ornaments"></div>
+
+                <!-- the last gift: appears once every ornament is hung -->
+                <button class="gift" id="gift" type="button" aria-label="Open the gift">
+                    <span class="gift-glow"></span>
+                    <span class="gift-tip">open me</span>
+                    <svg viewBox="0 0 80 84" xmlns="http://www.w3.org/2000/svg">
+                        <ellipse cx="40" cy="80" rx="30" ry="4" fill="rgba(0,0,0,0.25)" />
+                        <rect x="9" y="34" width="62" height="44" rx="4" fill="#c23b4a" />
+                        <rect x="36" y="34" width="8" height="44" fill="#f5c76b" />
+                        <g class="gift-lid">
+                            <rect x="4" y="22" width="72" height="16" rx="4" fill="#d94c5e" />
+                            <rect x="36" y="22" width="8" height="16" fill="#f5c76b" />
+                            <path d="M40 22 C28 4 14 10 22 20 C28 24 36 22 40 22 Z" fill="#f5c76b" />
+                            <path d="M40 22 C52 4 66 10 58 20 C52 24 44 22 40 22 Z" fill="#f5c76b" />
+                            <circle cx="40" cy="20" r="5" fill="#e7a93a" />
+                        </g>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- ===== snowy ground + snowman ===== -->
+        <div class="ground" aria-hidden="true"></div>
+
+        <button class="snowman" id="snowman" type="button" aria-label="Poke the snowman">
+            <span class="bubble" id="bubble"></span>
+            <svg viewBox="0 0 90 112" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 76 L3 62 M74 76 L87 64" stroke="#7a4a2b" stroke-width="2.6" stroke-linecap="round" />
+                <circle cx="45" cy="82" r="27" fill="#fff" stroke="#d6e8f2" stroke-width="2" />
+                <circle cx="45" cy="42" r="20" fill="#fff" stroke="#d6e8f2" stroke-width="2" />
+                <path d="M25 37 Q45 6 65 37 Z" fill="#c23b4a" />
+                <rect x="24" y="33" width="42" height="8" rx="4" fill="#fff" />
+                <circle cx="45" cy="11" r="6" fill="#fff" />
+                <circle cx="38" cy="45" r="2.2" fill="#24303a" />
+                <circle cx="52" cy="45" r="2.2" fill="#24303a" />
+                <path d="M45 48 L62 52 L45 54 Z" fill="#ff9a3d" />
+                <circle cx="32" cy="52" r="3.6" fill="#ff9fb8" opacity="0.65" />
+                <circle cx="58" cy="52" r="3.6" fill="#ff9fb8" opacity="0.65" />
+                <path d="M39 57 Q45 62 51 57" stroke="#24303a" stroke-width="1.6" fill="none"
+                    stroke-linecap="round" />
+                <rect x="24" y="60" width="42" height="9" rx="4.5" fill="#c23b4a" />
+                <path class="scarf-tail" d="M55 66 Q62 80 58 90 L49 88 Q53 78 48 67 Z" fill="#c23b4a" />
+                <circle cx="45" cy="78" r="2.4" fill="#24303a" />
+                <circle cx="45" cy="90" r="2.4" fill="#24303a" />
+                <circle cx="45" cy="102" r="2.4" fill="#24303a" />
+            </svg>
+        </button>
+    </main>
+
+    <!-- ===== the gate ===== -->
+    <div class="gate" id="gate">
+        <div class="gate-content">
+            <p class="gate-eyebrow">december 7 &middot; one year &amp; one month</p>
+            <h1 class="gate-title">Merry<br>Christmas</h1>
+            <p class="gate-sleeps" id="gateSleeps"></p>
+            <button class="gate-button" id="enterBtn" type="button">light up the tree</button>
+            <p class="gate-hint">(turn your sound on)</p>
+        </div>
+    </div>
+
+    <!-- ===== the letter ===== -->
+    <div class="letter-overlay" id="letterOverlay">
+        <div class="letter-card" role="dialog" aria-label="A letter for you">
+            <p class="letter-kicker">13 months of us</p>
+            <h2 class="letter-title">Merry Christmas, my love</h2>
+            <p class="letter-para" id="para1"></p>
+            <p class="letter-para" id="para2"></p>
+            <p class="letter-sign" id="letterSign"></p>
+            <button class="btn" id="backBtn" type="button">back to the tree</button>
+        </div>
+    </div>
+
+    <div class="sound-toggle" id="soundToggle" title="mute/unmute">
+        <span id="soundIcon">&#9834;</span>
+    </div>
+
+    <!-- snowfall + the sparkle and heart bursts, on top of everything -->
+    <canvas id="particles" class="particles" aria-hidden="true"></canvas>
+
+    <audio id="bgMusic" src="css/audios/enchanted.mp3" loop></audio>
+    <script src="js/index.js"></script>
+</body>
+
+</html>
