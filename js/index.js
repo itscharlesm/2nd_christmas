@@ -79,7 +79,7 @@ const CONFIG = {
     const soundIcon = $('soundIcon');
 
     $('total').textContent = CONFIG.total;
-    letterSign.innerHTML = 'Merry Christmas &amp; happy 1 year, 1 month.<br>— ' + CONFIG.signature;
+    letterSign.innerHTML = 'Happy 1 year and 1 month baby <br>— ' + CONFIG.signature;
 
     /* ======================================================================
        Snowfall + sparkle/heart bursts
@@ -403,7 +403,7 @@ const CONFIG = {
         fx.radial(c.x, c.y, 26, { minSpeed: 60, maxSpeed: 300, g: 40, heartRatio: 0.1, color: '#ffe9b0' });
         await sleep(1800);
         state = 'lit';
-        setNote('', 'tap a glowing sparkle to hang your first ornament');
+        setNote('', 'it is glowing on the tree');
     }
 
     /* typewriter for the letter (full text is laid out up front, hidden) */
