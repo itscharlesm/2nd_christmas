@@ -1,7 +1,5 @@
-/* ==========================================================================
-   Christmas monthsary — a cozy winter night
-   Pine green, cranberry, candy pink and gold, under a snowy sky.
-   ========================================================================== */
+/* Christmas monthsary — a cozy winter night
+   Pine green, cranberry, candy pink and gold, under a snowy sky. */
 
 :root {
     --night: #06182a;
@@ -32,7 +30,8 @@
     box-sizing: border-box;
 }
 
-html, body {
+html,
+body {
     height: 100%;
     margin: 0;
     overflow: hidden;
@@ -46,7 +45,9 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, p {
+h1,
+h2,
+p {
     margin: 0;
 }
 
@@ -64,9 +65,7 @@ button {
     outline-offset: 3px;
 }
 
-/* ==========================================================================
-   Sky
-   ========================================================================== */
+/* Sky */
 
 .sky {
     position: fixed;
@@ -109,8 +108,13 @@ button {
 }
 
 @keyframes skyTwinkle {
-    from { opacity: 0.35; }
-    to { opacity: 0.95; }
+    from {
+        opacity: 0.35;
+    }
+
+    to {
+        opacity: 0.95;
+    }
 }
 
 .moon {
@@ -124,9 +128,7 @@ button {
     box-shadow: 0 0 30px 8px rgba(255, 233, 176, 0.22);
 }
 
-/* ==========================================================================
-   Scene layout
-   ========================================================================== */
+/* Scene layout */
 
 .scene {
     position: fixed;
@@ -175,9 +177,7 @@ button {
     color: var(--gold-soft);
 }
 
-/* ==========================================================================
-   Note card
-   ========================================================================== */
+/* Note card */
 
 .note {
     position: relative;
@@ -222,9 +222,7 @@ button {
     color: var(--cream);
 }
 
-/* ==========================================================================
-   Tree area
-   ========================================================================== */
+/* Tree area */
 
 .tree-area {
     position: relative;
@@ -284,8 +282,15 @@ button {
 }
 
 @keyframes bulbTwinkle {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.4; }
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.4;
+    }
 }
 
 /* the star */
@@ -320,19 +325,32 @@ button {
 }
 
 @keyframes starPulse {
-    0%, 100% { transform: scale(1); }
-    50% { transform: scale(1.14); }
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.14);
+    }
 }
 
 @keyframes starSpin {
-    from { transform: rotate(0deg) scale(1); }
-    50% { transform: rotate(180deg) scale(1.4); }
-    to { transform: rotate(360deg) scale(1); }
+    from {
+        transform: rotate(0deg) scale(1);
+    }
+
+    50% {
+        transform: rotate(180deg) scale(1.4);
+    }
+
+    to {
+        transform: rotate(360deg) scale(1);
+    }
 }
 
-/* ==========================================================================
-   Hooks (where ornaments go) and ornaments
-   ========================================================================== */
+/* Hooks (where ornaments go) and ornaments */
 
 .spots,
 .ornaments {
@@ -395,13 +413,27 @@ button {
 }
 
 @keyframes spotPulse {
-    0%, 100% { transform: scale(0.85); }
-    50% { transform: scale(1.15); }
+
+    0%,
+    100% {
+        transform: scale(0.85);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
 }
 
 @keyframes spotRipple {
-    from { transform: scale(0.5); opacity: 1; }
-    to { transform: scale(1.7); opacity: 0; }
+    from {
+        transform: scale(0.5);
+        opacity: 1;
+    }
+
+    to {
+        transform: scale(1.7);
+        opacity: 0;
+    }
 }
 
 .ornament {
@@ -428,30 +460,67 @@ button {
 }
 
 @keyframes hangIn {
-    0% { transform: translate(-50%, -30px) scale(0.2); opacity: 0; }
-    55% { transform: translate(-50%, 5px) scale(1.12); opacity: 1; }
-    100% { transform: translate(-50%, 0) scale(1); opacity: 1; }
+    0% {
+        transform: translate(-50%, -30px) scale(0.2);
+        opacity: 0;
+    }
+
+    55% {
+        transform: translate(-50%, 5px) scale(1.12);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translate(-50%, 0) scale(1);
+        opacity: 1;
+    }
 }
 
 @keyframes swing {
-    0% { transform: translate(-50%, 0) rotate(0deg); }
-    25% { transform: translate(-50%, 0) rotate(5deg); }
-    75% { transform: translate(-50%, 0) rotate(-5deg); }
-    100% { transform: translate(-50%, 0) rotate(0deg); }
+    0% {
+        transform: translate(-50%, 0) rotate(0deg);
+    }
+
+    25% {
+        transform: translate(-50%, 0) rotate(5deg);
+    }
+
+    75% {
+        transform: translate(-50%, 0) rotate(-5deg);
+    }
+
+    100% {
+        transform: translate(-50%, 0) rotate(0deg);
+    }
 }
 
 @keyframes ringShake {
-    0% { transform: translate(-50%, 0) rotate(0deg); }
-    20% { transform: translate(-50%, 0) rotate(22deg); }
-    40% { transform: translate(-50%, 0) rotate(-18deg); }
-    60% { transform: translate(-50%, 0) rotate(12deg); }
-    80% { transform: translate(-50%, 0) rotate(-6deg); }
-    100% { transform: translate(-50%, 0) rotate(0deg); }
+    0% {
+        transform: translate(-50%, 0) rotate(0deg);
+    }
+
+    20% {
+        transform: translate(-50%, 0) rotate(22deg);
+    }
+
+    40% {
+        transform: translate(-50%, 0) rotate(-18deg);
+    }
+
+    60% {
+        transform: translate(-50%, 0) rotate(12deg);
+    }
+
+    80% {
+        transform: translate(-50%, 0) rotate(-6deg);
+    }
+
+    100% {
+        transform: translate(-50%, 0) rotate(0deg);
+    }
 }
 
-/* ==========================================================================
-   The gift
-   ========================================================================== */
+/* The gift */
 
 .gift {
     position: absolute;
@@ -491,11 +560,28 @@ button {
 }
 
 @keyframes giftWiggle {
-    0%, 60%, 100% { transform: rotate(0deg) scale(1); }
-    68% { transform: rotate(-6deg) scale(1.06); }
-    76% { transform: rotate(6deg) scale(1.06); }
-    84% { transform: rotate(-4deg) scale(1.03); }
-    92% { transform: rotate(3deg) scale(1.01); }
+
+    0%,
+    60%,
+    100% {
+        transform: rotate(0deg) scale(1);
+    }
+
+    68% {
+        transform: rotate(-6deg) scale(1.06);
+    }
+
+    76% {
+        transform: rotate(6deg) scale(1.06);
+    }
+
+    84% {
+        transform: rotate(-4deg) scale(1.03);
+    }
+
+    92% {
+        transform: rotate(3deg) scale(1.01);
+    }
 }
 
 .gift-lid {
@@ -547,13 +633,18 @@ button {
 }
 
 @keyframes tipBob {
-    0%, 100% { transform: translateX(-50%) translateY(0); }
-    50% { transform: translateX(-50%) translateY(-5px); }
+
+    0%,
+    100% {
+        transform: translateX(-50%) translateY(0);
+    }
+
+    50% {
+        transform: translateX(-50%) translateY(-5px);
+    }
 }
 
-/* ==========================================================================
-   Ground + snowman
-   ========================================================================== */
+/* Ground + snowman */
 
 .ground {
     position: absolute;
@@ -615,10 +706,21 @@ button {
 }
 
 @keyframes hop {
-    0% { transform: translateY(0) scale(1, 1); }
-    25% { transform: translateY(0) scale(1.08, 0.9); }
-    55% { transform: translateY(-16px) scale(0.95, 1.06); }
-    100% { transform: translateY(0) scale(1, 1); }
+    0% {
+        transform: translateY(0) scale(1, 1);
+    }
+
+    25% {
+        transform: translateY(0) scale(1.08, 0.9);
+    }
+
+    55% {
+        transform: translateY(-16px) scale(0.95, 1.06);
+    }
+
+    100% {
+        transform: translateY(0) scale(1, 1);
+    }
 }
 
 .scarf-tail {
@@ -628,8 +730,15 @@ button {
 }
 
 @keyframes scarfSway {
-    0%, 100% { transform: rotate(-6deg); }
-    50% { transform: rotate(9deg); }
+
+    0%,
+    100% {
+        transform: rotate(-6deg);
+    }
+
+    50% {
+        transform: rotate(9deg);
+    }
 }
 
 .bubble {
@@ -668,9 +777,7 @@ button {
     transform: translate(-30%, 0) scale(1);
 }
 
-/* ==========================================================================
-   Sleigh
-   ========================================================================== */
+/* Sleigh */
 
 .sleigh {
     position: absolute;
@@ -697,23 +804,41 @@ button {
 }
 
 @keyframes sleighFly {
-    0% { transform: translateX(-180px); }
-    36%, 100% { transform: translateX(calc(100vw + 180px)); }
+    0% {
+        transform: translateX(-180px);
+    }
+
+    36%,
+    100% {
+        transform: translateX(calc(100vw + 180px));
+    }
 }
 
 @keyframes sleighBob {
-    0%, 100% { transform: translateY(0) rotate(-2deg); }
-    50% { transform: translateY(-8px) rotate(2deg); }
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(-2deg);
+    }
+
+    50% {
+        transform: translateY(-8px) rotate(2deg);
+    }
 }
 
 @keyframes noseGlow {
-    0%, 100% { opacity: 0.7; }
-    50% { opacity: 1; }
+
+    0%,
+    100% {
+        opacity: 0.7;
+    }
+
+    50% {
+        opacity: 1;
+    }
 }
 
-/* ==========================================================================
-   Gate
-   ========================================================================== */
+/* Gate */
 
 .gate {
     position: fixed;
@@ -783,11 +908,27 @@ button {
 }
 
 @keyframes gateBeat {
-    0%, 100% { transform: scale(1); }
-    14% { transform: scale(1.07); }
-    28% { transform: scale(1); }
-    42% { transform: scale(1.05); }
-    56% { transform: scale(1); }
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    14% {
+        transform: scale(1.07);
+    }
+
+    28% {
+        transform: scale(1);
+    }
+
+    42% {
+        transform: scale(1.05);
+    }
+
+    56% {
+        transform: scale(1);
+    }
 }
 
 .gate-hint {
@@ -798,9 +939,7 @@ button {
     opacity: 0.6;
 }
 
-/* ==========================================================================
-   Letter
-   ========================================================================== */
+/* Letter */
 
 .letter-overlay {
     position: fixed;
@@ -866,7 +1005,7 @@ button {
     text-align: left;
 }
 
-.letter-para + .letter-para {
+.letter-para+.letter-para {
     margin-top: 0.85rem;
 }
 
@@ -885,8 +1024,16 @@ button {
 }
 
 @keyframes blink {
-    0%, 49% { opacity: 1; }
-    50%, 100% { opacity: 0; }
+
+    0%,
+    49% {
+        opacity: 1;
+    }
+
+    50%,
+    100% {
+        opacity: 0;
+    }
 }
 
 .letter-sign,
@@ -927,9 +1074,7 @@ button {
     touch-action: manipulation;
 }
 
-/* ==========================================================================
-   Sound toggle + canvas
-   ========================================================================== */
+/* Sound toggle + canvas */
 
 .sound-toggle {
     position: fixed;
@@ -975,9 +1120,7 @@ button {
     pointer-events: none;
 }
 
-/* ==========================================================================
-   Small screens + reduced motion
-   ========================================================================== */
+/* Small screens + reduced motion */
 
 @media (max-height: 640px) {
     .count {
@@ -995,9 +1138,21 @@ button {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .sky::before, .sky::after, .scene.lit .bulb, .spot::before, .spot::after,
-    .gate-button, .scarf-tail, .gift.show:not(.open) svg, .gift-tip,
-    .sleigh, .sleigh svg, .sleigh .nose, .star.lit .star-shape, .ornament {
+
+    .sky::before,
+    .sky::after,
+    .scene.lit .bulb,
+    .spot::before,
+    .spot::after,
+    .gate-button,
+    .scarf-tail,
+    .gift.show:not(.open) svg,
+    .gift-tip,
+    .sleigh,
+    .sleigh svg,
+    .sleigh .nose,
+    .star.lit .star-shape,
+    .ornament {
         animation: none !important;
     }
 

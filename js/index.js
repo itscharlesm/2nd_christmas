@@ -1,7 +1,5 @@
-/* ==========================================================================
-   Christmas monthsary — interactions
-   Everything you might want to personalize lives in CONFIG below.
-   ========================================================================== */
+/* Christmas monthsary — interactions
+   Everything you might want to personalize lives in CONFIG below. */
 
 const CONFIG = {
     total: 13, // 1 year + 1 month = 13 ornaments
@@ -81,16 +79,14 @@ const CONFIG = {
     $('total').textContent = CONFIG.total;
     letterSign.innerHTML = 'Happy 1 year and 1 month baby <br>— ' + CONFIG.signature;
 
-    /* ======================================================================
-       Snowfall + sparkle/heart bursts
-       ====================================================================== */
+    /* Snowfall + sparkle/heart bursts */
 
     const fx = (function () {
         const canvas = $('particles');
         const ctx = canvas.getContext && canvas.getContext('2d');
 
         if (!ctx) {
-            const noop = function () {};
+            const noop = function () { };
             return { resize: noop, start: noop, setSnow: noop, radial: noop };
         }
 
@@ -242,9 +238,7 @@ const CONFIG = {
         };
     })();
 
-    /* ======================================================================
-       Building the tree: string lights + the hooks for the ornaments
-       ====================================================================== */
+    /* Building the tree: string lights + the hooks for the ornaments */
 
     const SVGNS = 'http://www.w3.org/2000/svg';
 
@@ -317,9 +311,7 @@ const CONFIG = {
         return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
     }
 
-    /* ======================================================================
-       The note card
-       ====================================================================== */
+    /* The note card */
 
     function setNote(month, text) {
         noteInner.classList.add('swap');
@@ -331,9 +323,7 @@ const CONFIG = {
         }, reduced ? 40 : 180);
     }
 
-    /* ======================================================================
-       The story
-       ====================================================================== */
+    /* The story */
 
     let state = 'dark'; // dark -> lit -> done -> letter -> free
     let placed = 0;
@@ -479,9 +469,7 @@ const CONFIG = {
         fx.radial(window.innerWidth / 2, window.innerHeight * 0.55, 30, { minSpeed: 100, maxSpeed: 380, g: 240, heartRatio: 0.6 });
     }
 
-    /* ======================================================================
-       Little extras: snowman, sleigh, star, free taps
-       ====================================================================== */
+    /* Little extras: snowman, sleigh, star, free taps */
 
     let snowIdx = 0;
     let bubbleTimer = null;
@@ -523,9 +511,7 @@ const CONFIG = {
         if (typing) skipTyping = true;
     });
 
-    /* ======================================================================
-       Wiring
-       ====================================================================== */
+    /* Wiring */
 
     buildLights();
     SPOTS.forEach(function (spot, i) {
@@ -546,7 +532,7 @@ const CONFIG = {
 
     soundToggle.addEventListener('click', function () {
         if (bgMusic.paused) {
-            bgMusic.play().catch(function () {});
+            bgMusic.play().catch(function () { });
             soundToggle.classList.remove('muted');
             soundIcon.textContent = '♪';
         } else {
