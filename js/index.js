@@ -12,34 +12,34 @@ const CONFIG = {
         'thankful kaayo ko gisugot ko nimo.',
         'I dont want to be misunderstood. I love you Alliah Bianca Pelegrino.',
         "every corny effort I do is okay for me as long as I'll see you smile.",
-        'Just like the sun that shines bright, every day you give me nothing but light.',
+        'just like the sun that shines bright, every day you give me nothing but light.',
         'you are the kind of rare and pretty girl that people write poems about but rarely get to hold.',
         "just like the song, you're the only girl I'll be longing to be loved, and that is why I'm really thankful for your love.",
         'just like these puzzles, you\'re always my missing piece.You complete my life, and that\'s what you mean to me.',
         'eight months with you, and every month we encountered has been my favorite.',
         "you're my 'Yellow' because you're my source of comfort, brightness, and unconditional love.",
         'you\'re the best, and I\'m truly enchanted to meet you.',
-        "No matter what life brings, whether it\'s the highs or lows, I would always choose to go through it all with you.",
-        'You were not my first, but you were the first of everything.',
-        "and we're only just getting started."
+        "no matter what life brings, whether it\'s the highs or lows, I would always choose to go through it all with you.",
+        'you were not my first, but you were the first of everything.',
+        "just to remind you that you\'re mine and I\'m yours."
     ],
 
     finishNote: "13 ornaments for 13 months. There's one more thing waiting under the tree…",
-    freeNote: 'the tree is all yours. poke the snowman, tap the star, catch the sleigh!',
+    freeNote: 'may our 13 months together be the beginning of many more!',
 
     // The letter: two paragraphs.
     paragraphs: [
-        "My love, Merry Christmas! A year and a month ago I didn't know December could feel this warm. You are the one gift I never had to wrap, and the one I get to keep every single day.",
-        "Thank you for thirteen months of laughing, loving, and being my home. Here's to Christmas lights, cold hands, and you holding mine for every season still to come."
+        "My pretty baby, Happy Monthsary and Advance Merry Christmas! A year and a month ago I didn't know December could feel this warm. You are the one gift I never expected, and the one I get to keep every single day.",
+        "Thank you for thirteen months of joy, loving, and being my pahinga. I'm excited for all the seasons yet to come for us. As long as i have you, I know I'll always be the luckiest man alive. I love you so much, my baby."
     ],
 
     snowmanLines: [
-        "you two are so cute!",
-        "13 months, wow!",
-        "I'm melting... for you",
-        "perfect snuggle weather!",
-        "merry christmas!",
-        "go on, hang the ornaments"
+        "Happy 13 months, baby!",
+        "I love you so much!",
+        "Advance Merry Christmas!",
+        "It's always been you!",
+        "I don't want anybody but you!",
+        "You'll always be my baby"
     ]
 };
 
@@ -393,7 +393,7 @@ const CONFIG = {
         fx.radial(c.x, c.y, 26, { minSpeed: 60, maxSpeed: 300, g: 40, heartRatio: 0.1, color: '#ffe9b0' });
         await sleep(1800);
         state = 'lit';
-        setNote('', 'these are my previous lines in my message in every monthsary we had.');
+        setNote('', 'these are the lines I\'ve used in every monthsary message we\'ve had.');
     }
 
     /* typewriter for the letter (full text is laid out up front, hidden) */
