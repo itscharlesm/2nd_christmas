@@ -9,18 +9,18 @@ const CONFIG = {
     // One note per ornament, in the order she hangs them (Month 1 ... Month 13).
     // These are sweet placeholders: swap in your real memories.
     messages: [
-        'the month everything started to glow.',
-        'you made ordinary days feel like holidays.',
-        'my favorite sound is still your laugh.',
-        'you became my favorite person to text first.',
-        'every plan is better with you in it.',
-        "half a year, and I'd still pick you.",
-        'you make quiet moments feel full.',
-        'home started to look a lot like you.',
-        "you're my favorite kind of adventure.",
-        'even the cold days feel warm with you.',
-        "you're the reason I smile at my phone.",
-        'one whole year of you. best year ever.',
+        'thankful kaayo ko gisugot ko nimo.',
+        'I dont want to be misunderstood. I love you Alliah Bianca Pelegrino.',
+        "every corny effort I do is okay for me as long as I'll see you smile.",
+        'Just like the sun that shines bright, every day you give me nothing but light.',
+        'you are the kind of rare and pretty girl that people write poems about but rarely get to hold.',
+        "just like the song, you're the only girl I'll be longing to be loved, and that is why I'm really thankful for your love.",
+        'just like these puzzles, you\'re always my missing piece.You complete my life, and that\'s what you mean to me.',
+        'eight months with you, and every month we encountered has been my favorite.',
+        "you're my 'Yellow' because you're my source of comfort, brightness, and unconditional love.",
+        'you\'re the best, and I\'m truly enchanted to meet you.',
+        "No matter what life brings, whether it\'s the highs or lows, I would always choose to go through it all with you.",
+        'You were not my first, but you were the first of everything.',
         "and we're only just getting started."
     ],
 
@@ -393,7 +393,7 @@ const CONFIG = {
         fx.radial(c.x, c.y, 26, { minSpeed: 60, maxSpeed: 300, g: 40, heartRatio: 0.1, color: '#ffe9b0' });
         await sleep(1800);
         state = 'lit';
-        setNote('', 'it is glowing on the tree');
+        setNote('', 'these are my previous lines in my message in every monthsary we had.');
     }
 
     /* typewriter for the letter (full text is laid out up front, hidden) */
